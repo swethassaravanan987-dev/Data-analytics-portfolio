@@ -32,3 +32,6 @@ Blinkit Sales Dashboard Proj.pbix
 
 ## Skills Demonstrated
 Data Analysis | Power BI | Data Visualization | DAX | Business Intelligence
+## Dashboard Preview
+
+![Blinkit Dashboard](<blinkit dashboard png.png>)
